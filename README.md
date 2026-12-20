@@ -11,6 +11,14 @@ An academic machine learning project at Collège La Cité exploring how chemical
 - Identify natural groups using unsupervised clustering.
 - Compare models against baselines, tune hyperparameters and interpret results.
 
+## Dataset and attribution
+
+The files `winequality-red.csv` and `winequality-white.csv` correspond to the [UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality). The dataset is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Cortez, P., Cerdeira, A., Almeida, F., Matos, T., & Reis, J. (2009). *Wine Quality* [Dataset]. UCI Machine Learning Repository. [https://doi.org/10.24432/C56S3T](https://doi.org/10.24432/C56S3T).
+
+The processed files in this repository are derived from the original data through merging, cleaning, feature preparation and train/test splitting.
+
 ## Methodology
 
 The red and white wine datasets are combined, cleaned and explored. A reusable Python module handles data loading, duplicate removal and quality categorization. The supervised experiments use train/test splits, cross-validation and GridSearchCV to compare models. Scaling is incorporated where appropriate.
